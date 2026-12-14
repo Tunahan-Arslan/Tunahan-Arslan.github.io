@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tunahan Arslan — Bilgisayar Mühendisi &amp; Yazılım Geliştirici</title>
-<meta name="description" content="Bilgisayar Mühendisi. Flutter ile Google Play'de yayınlanan mobil oyun, Unity 6 ile geliştirilen strateji oyunu ve .NET tabanlı bina yönetim platformu deneyimi.">
+<meta name="description" content="Bilgisayar Mühendisi. ASP.NET Core, EF Core ve SQL Server ile backend / full-stack projeler; Flutter ile Google Play'de yayınlanan mobil oyun ve Unity 6 ile geliştirilen strateji oyunu.">
 
 <meta property="og:title" content="Tunahan Arslan — Portfolyo">
-<meta property="og:description" content="Bilgisayar Mühendisi ve Kypchak Studios kurucusu. Mobil, oyun ve web projeleri.">
+<meta property="og:description" content="Bilgisayar Mühendisi ve Kipchak Studios kurucusu. Mobil, oyun ve web projeleri.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://tunahan-arslan.github.io/">
 
@@ -751,7 +751,8 @@ footer a:hover { color: var(--accent); }
 <div class="nav-wrap">
   <nav class="navbar" id="navbar">
     <a href="#hakkimda" class="nav-link">Deneyim</a>
-    <a href="#kypchak" class="nav-link">Kypchak Studios</a>
+    <a href="#backend" class="nav-link">Projeler</a>
+    <a href="#kypchak" class="nav-link">Kipchak Studios</a>
     <a href="#ilkeler" class="nav-link">Mühendislik</a>
     <a href="#isbirligi" class="nav-link">İş Birliği</a>
     <a href="#teknolojiler" class="nav-link">Teknolojiler</a>
@@ -773,7 +774,7 @@ footer a:hover { color: var(--accent); }
         <div class="pill-group">
           <span class="pill"><span class="ping"></span> Hatay · Türkiye</span>
           <span class="pill gold">Yazılım Geliştirici</span>
-          <span class="pill green">Kypchak Studios</span>
+          <span class="pill green">Kipchak Studios</span>
         </div>
 
         <h1>
@@ -786,13 +787,11 @@ footer a:hover { color: var(--accent); }
         </h1>
 
         <p class="lede">
-          7 ay bir yazılım girişiminde <b>kurucu ortak</b> olarak çalıştım;
-          şimdi <b>Kypchak Studios</b> adıyla mobil oyunlar geliştiriyorum. İlk oyunum
-          <b>Ganimet: Kasa Aç</b> Google Play'de yayında, Unity ile geliştirdiğim strateji oyunu ise yolda.
+          <b>ASP.NET Core, Entity Framework Core ve SQL Server</b> ile backend ve full-stack uygulamalar geliştiriyorum. 7 ay bir yazılım girişiminde <b>kurucu ortak</b> olarak çalıştım; ayrıca <b>Kipchak Studios</b> adıyla mobil oyunlar yayınlıyorum: <b>Ganimet: Kasa Aç</b> Google Play'de yayında.
         </p>
 
         <div class="cta">
-          <a class="btn solid" href="#kypchak">
+          <a class="btn solid" href="#backend">
             Projelerimi İncele
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
           </a>
@@ -823,7 +822,7 @@ footer a:hover { color: var(--accent); }
               <!-- Sahne 0: Ganimet (Google Play'de yayında) -->
               <div class="scene current" id="scene-0">
                 <div class="scene-tag">
-                  <span>Kypchak Studios</span>
+                  <span>Kipchak Studios</span>
                   <span class="badge green">Yayında</span>
                 </div>
                 <div class="bar" style="height:12px;width:60%;margin-bottom:18px"></div>
@@ -960,16 +959,139 @@ footer a:hover { color: var(--accent); }
 </section>
 
 <!-- ══════════════ 02 · KYPCHAK STUDIOS & ÜRÜN HATTI ══════════════ -->
-<section id="kypchak">
+<section id="backend">
   <div class="wrap sec">
     <div class="sec-label rv">
       <div class="sec-num">02</div>
-      <h2>Kypchak Studios &amp; Ürün Hattı</h2>
+      <h2>Backend &amp; Full-Stack Projeler</h2>
     </div>
 
     <div class="sec-body">
       <p class="intro rv">
-        <b>Kypchak Studios</b>, Google Play'deki geliştirici hesabım. Oyunlarımı tek başıma tasarlıyor, geliştiriyor ve yayınlıyorum.
+        Kaynak kodu GitHub'da açık, <b>veri tutarlılığı, eşzamanlılık ve test</b> odaklı iki proje ve üniversite döneminden bir ekip çalışması. Bu projelerde yapay zekâ araçlarından yararlandım; nasıl çalıştığımı aşağıdaki "Yapay Zekâ ile Çalışma" bölümünde anlattım ve tasarım kararlarını görüşmede ayrıntılı açıklayabilirim.
+      </p>
+
+      <div class="pipeline-cards">
+
+        <article class="pipe-card rv">
+          <div class="pipe-meta-header">
+            <span class="pipe-badge beta">GitHub'da Açık</span>
+            <span style="font-size:12px;color:var(--dim);font-weight:600">ASP.NET Core · EF Core · SQL Server</span>
+          </div>
+          <h3>wallet-api: Dijital Cüzdan ve Para Transferi API'si</h3>
+          <p class="summary">
+            Sanal parayla çalışan bir cüzdan ve para transferi REST API'si: kayıt ve JWT ile giriş, kullanıcı başına bir cüzdan, para yatırma, çekme ve transfer. Aynı isteğin tekrar gönderilmesi parayı iki kez hareket ettirmez; eşzamanlı transferlerde bakiye tutarlılığı satır kilitleriyle korunuyor.
+          </p>
+          <div class="feature-grid">
+            <div class="feature-item">
+              <span>Tutarlılık</span>
+              <strong>Idempotency-Key · UPDLOCK Satır Kilitleri</strong>
+            </div>
+            <div class="feature-item">
+              <span>Denetim İzi</span>
+              <strong>Değiştirilemez (Append-Only) Defter · Veritabanı Tetikleyicileri</strong>
+            </div>
+            <div class="feature-item">
+              <span>Test</span>
+              <strong>Gerçek SQL Server'a Karşı Entegrasyon Testleri · Kilitlenme Senaryosu</strong>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">ASP.NET Core (.NET 10)</span>
+            <span class="tag">Entity Framework Core</span>
+            <span class="tag">MS SQL Server</span>
+            <span class="tag">JWT</span>
+            <span class="tag">GitHub Actions</span>
+          </div>
+          <a class="btn line" href="https://github.com/Tunahan-Arslan/wallet-api" target="_blank" rel="noopener" style="margin-top:18px">
+            GitHub'da İncele
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="pipe-card rv">
+          <div class="pipe-meta-header">
+            <span class="pipe-badge beta">GitHub'da Açık</span>
+            <span style="font-size:12px;color:var(--dim);font-weight:600">ASP.NET Core · React · TypeScript · SQL Server</span>
+          </div>
+          <h3>appointment-system: Randevu Yönetim Sistemi</h3>
+          <p class="summary">
+            Personel, müşteri ve yönetici rolleriyle çalışan randevu sistemi: ASP.NET Core API ve React + TypeScript web arayüzü. Aynı anda gelen isteklerde çifte rezervasyonu önlemek için satır kilidi kullanıyor; Docker Compose ile çalışıyor.
+          </p>
+          <div class="feature-grid">
+            <div class="feature-item">
+              <span>Çifte Rezervasyon</span>
+              <strong>Satır Kilidi (UPDLOCK, ROWLOCK)</strong>
+            </div>
+            <div class="feature-item">
+              <span>Eşzamanlılık Testi</span>
+              <strong>25 Eşzamanlı İstek · Kilitsiz 12 Rezervasyon Geçti, Kilitle Yalnızca 1</strong>
+            </div>
+            <div class="feature-item">
+              <span>Dağıtım</span>
+              <strong>Docker Compose · CI'da Docker Duman Testi</strong>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">ASP.NET Core (.NET 10)</span>
+            <span class="tag">Entity Framework Core</span>
+            <span class="tag">MS SQL Server</span>
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">JWT &amp; Roller</span>
+            <span class="tag">Docker</span>
+            <span class="tag">GitHub Actions</span>
+          </div>
+          <a class="btn line" href="https://github.com/Tunahan-Arslan/appointment-system" target="_blank" rel="noopener" style="margin-top:18px">
+            GitHub'da İncele
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+        </article>
+
+        <article class="pipe-card rv">
+          <div class="pipe-meta-header">
+            <span class="pipe-badge beta">Ekip Projesi · Bitirme</span>
+            <span style="font-size:12px;color:var(--dim);font-weight:600">ASP.NET MVC · MS SQL Server</span>
+          </div>
+          <h3>Üniversiteler İçin İletişim Platformu</h3>
+          <p class="summary">
+            TÜBİTAK 2209-A desteğiyle ekip olarak geliştirdiğimiz ve bitirme projemiz olan üniversite iletişim platformu. Projede ön yüz geliştirme ve test süreçlerini üstlendim. Çalışma, Mart 2025'te NSET-2025 kongresinde (Palandöken) bildiri olarak sunuldu; bildirinin ortak yazarıyım.
+          </p>
+          <div class="feature-grid">
+            <div class="feature-item">
+              <span>Destek</span>
+              <strong>TÜBİTAK 2209-A</strong>
+            </div>
+            <div class="feature-item">
+              <span>Yayın</span>
+              <strong>NSET-2025 Kongre Bildirisi · Mart 2025</strong>
+            </div>
+            <div class="feature-item">
+              <span>Rolüm</span>
+              <strong>Ön Yüz &amp; Test</strong>
+            </div>
+          </div>
+          <div class="tags">
+            <span class="tag">ASP.NET MVC</span>
+            <span class="tag">MS SQL Server</span>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="kypchak">
+  <div class="wrap sec">
+    <div class="sec-label rv">
+      <div class="sec-num">03</div>
+      <h2>Kipchak Studios &amp; Ürün Hattı</h2>
+    </div>
+
+    <div class="sec-body">
+      <p class="intro rv">
+        <b>Kipchak Studios</b>, Google Play'deki geliştirici hesabım. Oyunlarımı tek başıma tasarlıyor, geliştiriyor ve yayınlıyorum.
       </p>
 
       <div class="pipeline-cards">
@@ -994,8 +1116,8 @@ footer a:hover { color: var(--accent); }
               <strong>Panelden Başlar · Süresi Dolunca Kendiliğinden Biter</strong>
             </div>
             <div class="feature-item">
-              <span>Hile Koruması</span>
-              <strong>Firestore Güvenlik Kuralları · App Check</strong>
+              <span>Veri Güvenliği</span>
+              <strong>Firestore Güvenlik Kuralları · Emülatör Testleri</strong>
             </div>
           </div>
           <div class="tags">
@@ -1010,6 +1132,10 @@ footer a:hover { color: var(--accent); }
           </div>
           <a class="btn line" href="https://play.google.com/store/apps/details?id=com.kypchakstudios.ganimet" target="_blank" rel="noopener" style="margin-top:18px">
             Google Play'de Aç
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+          </a>
+          <a class="btn line" href="https://github.com/Tunahan-Arslan/ganimet" target="_blank" rel="noopener" style="margin-top:18px;margin-left:10px">
+            Kaynak Kod (GitHub)
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
           </a>
         </article>
@@ -1057,7 +1183,7 @@ footer a:hover { color: var(--accent); }
 <section id="ilkeler">
   <div class="wrap sec">
     <div class="sec-label rv">
-      <div class="sec-num">03</div>
+      <div class="sec-num">04</div>
       <h2>Mühendislik Prensiplerim</h2>
     </div>
 
@@ -1088,7 +1214,7 @@ footer a:hover { color: var(--accent); }
           <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
           <h3>Veri Güvenliği ve İzolasyon</h3>
           <p>
-            Firestore güvenlik kurallarını ve rol bazlı erişimi en baştan tasarlarım. Bir oyuncu başkasının verisine erişemez, istemciden gelen değere körü körüne güvenilmez.
+            Firestore güvenlik kurallarını ve rol bazlı erişimi en baştan tasarlarım. Bir oyuncu başkasının verisine erişemez, istemciden gelen değerler güvenlik kurallarıyla sınırlandırılır.
           </p>
         </article>
 
@@ -1108,7 +1234,7 @@ footer a:hover { color: var(--accent); }
 <section id="isbirligi">
   <div class="wrap sec">
     <div class="sec-label rv">
-      <div class="sec-num">04</div>
+      <div class="sec-num">05</div>
       <h2>Birlikte Nasıl Çalışabiliriz?</h2>
     </div>
 
@@ -1158,7 +1284,7 @@ footer a:hover { color: var(--accent); }
 <section id="teknolojiler">
   <div class="wrap sec">
     <div class="sec-label rv">
-      <div class="sec-num">05</div>
+      <div class="sec-num">06</div>
       <h2>Kullandığım Teknolojiler</h2>
     </div>
 
@@ -1180,6 +1306,9 @@ footer a:hover { color: var(--accent); }
       <span class="tech"><i></i>Dart</span>
       <span class="tech c"><i></i>Firebase</span>
       <span class="tech d"><i></i>JavaScript</span>
+      <span class="tech b"><i></i>React</span>
+      <span class="tech b"><i></i>TypeScript</span>
+      <span class="tech net"><i></i>REST API</span>
       <!-- dongu devami -->
       <span class="tech net"><i></i>C#</span>
       <span class="tech net"><i></i>ASP.NET Core MVC</span>
@@ -1190,6 +1319,9 @@ footer a:hover { color: var(--accent); }
       <span class="tech"><i></i>Dart</span>
       <span class="tech c"><i></i>Firebase</span>
       <span class="tech d"><i></i>JavaScript</span>
+      <span class="tech b"><i></i>React</span>
+      <span class="tech b"><i></i>TypeScript</span>
+      <span class="tech net"><i></i>REST API</span>
     </div>
   </div>
 
@@ -1200,6 +1332,7 @@ footer a:hover { color: var(--accent); }
       <span class="tech b"><i></i>xUnit &amp; Birim Testleri</span>
       <span class="tech c"><i></i>Node.js &amp; FCM</span>
       <span class="tech d"><i></i>GitHub Actions</span>
+      <span class="tech c"><i></i>Docker</span>
       <span class="tech"><i></i>Bootstrap</span>
       <span class="tech b"><i></i>Git &amp; GitHub</span>
       <span class="tech c"><i></i>Blender</span>
@@ -1209,6 +1342,7 @@ footer a:hover { color: var(--accent); }
       <span class="tech b"><i></i>xUnit &amp; Birim Testleri</span>
       <span class="tech c"><i></i>Node.js &amp; FCM</span>
       <span class="tech d"><i></i>GitHub Actions</span>
+      <span class="tech c"><i></i>Docker</span>
       <span class="tech"><i></i>Bootstrap</span>
       <span class="tech b"><i></i>Git &amp; GitHub</span>
       <span class="tech c"><i></i>Blender</span>
@@ -1227,7 +1361,7 @@ footer a:hover { color: var(--accent); }
 <section id="yapayzeka">
   <div class="wrap sec">
     <div class="sec-label rv">
-      <div class="sec-num">06</div>
+      <div class="sec-num">07</div>
       <h2>Yapay Zekâ ile Çalışma Disiplinim</h2>
     </div>
 
@@ -1269,7 +1403,7 @@ footer a:hover { color: var(--accent); }
 <!-- ══════════════ 07 · İLETİŞİM ══════════════ -->
 <section class="contact" id="iletisim">
   <div class="wrap rv">
-    <div class="sec-num">07 — İletişim</div>
+    <div class="sec-num">08 — İletişim</div>
     <h2>Bir projeniz veya teklifiniz mi var?</h2>
     <p>
       İster ekibiniz için yetkin bir yazılımcı arayışında olun, ister fikrinizi hayata geçirecek güvenilir bir freelance geliştiriciye ihtiyaç duyun. Detayları konuşalım.
@@ -1306,7 +1440,7 @@ footer a:hover { color: var(--accent); }
 
 <footer>
   <div class="wrap">
-    © <span id="yil">2026</span> Tunahan Arslan · Kypchak Studios ·
+    © <span id="yil">2026</span> Tunahan Arslan · Kipchak Studios ·
     <a href="https://github.com/Tunahan-Arslan" target="_blank" rel="noopener">github.com/Tunahan-Arslan</a> ·
     Hatay, Türkiye
   </div>
