@@ -545,7 +545,7 @@
   }
   // Gölge yalnızca: şekli ekran dışına çizip gölgesini yerine düşürür (kâğıdın altı boyanmaz, yırtık kenar kararmaz).
   function shadowRect(x, y, w, h, r, blur, offX, offY, alpha) {
-    var m = ctx.getTransform(), dx = -10000, dy = 0;
+    var m = ctx.getTransform(), dx = -1200, dy = 0;
     ctx.save();
     ctx.shadowColor = "rgba(0,0,0," + alpha + ")";
     ctx.shadowBlur = blur * dpr;
